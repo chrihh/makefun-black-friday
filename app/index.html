@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TagDrop — Black Friday deals, checked by hand</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, each found and price-checked at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <p class="brand"><span class="brand-tag">%</span> TagDrop</p>
+    <p class="masthead-note">Black Friday &amp; Cyber Monday 2026</p>
+  </div>
+</header>
+
+<section class="hero wrap" id="hero">
+  <h1>Black Friday deals, <em>checked</em> — not just listed.</h1>
+  <p class="lede">Every deal below was found and price-checked at its store on
+  <strong id="checked-on">today</strong>. Each card shows the sale price, the usual
+  price, the discount those two numbers actually make, and our honest verdict on
+  whether it is really a deal.</p>
+  <dl class="stats">
+    <div><dt>Deals checked</dt><dd id="stat-count">–</dd></div>
+    <div><dt>Stores</dt><dd id="stat-stores">–</dd></div>
+    <div><dt>Biggest cut</dt><dd id="stat-best">–</dd></div>
+    <div><dt>Total savings</dt><dd id="stat-savings">–</dd></div>
+  </dl>
+</section>
+
+<main class="wrap" id="list-view">
+  <form class="toolbar" id="toolbar" onsubmit="return false">
+    <label class="field field-search">
+      <span>Search</span>
+      <input id="search" type="search" placeholder="Try “TV”, “AirPods”, “mixer”…" autocomplete="off">
+    </label>
+    <label class="field">
+      <span>Category</span>
+      <select id="category"></select>
+    </label>
+    <label class="field">
+      <span>Store</span>
+      <select id="store"></select>
+    </label>
+    <label class="field">
+      <span>Discount</span>
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Sort</span>
+      <select id="sort">
+        <option value="best">Best deals first</option>
+        <option value="discount">Biggest % off</option>
+        <option value="savings">Biggest $ saving</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+      </select>
+    </label>
+    <button class="clear" id="clear" type="button">Clear</button>
+  </form>
+
+  <p class="result-count" id="result-count" role="status"></p>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+
+  <section class="how">
+    <h2>How to read the verdicts</h2>
+    <ul>
+      <li><strong>Scorching — real low:</strong> 55%+ off, or a confirmed all-time low. Act fast.</li>
+      <li><strong>Strong deal:</strong> a real saving against what the item cost in the autumn sales.</li>
+      <li><strong>Fair price:</strong> a genuine cut, just not a headline one.</li>
+      <li><strong>Thin discount:</strong> small or padded. Buy it only if you wanted it anyway.</li>
+    </ul>
+    <p>The discount on every card is computed from the two prices on that card — if the
+    maths ever disagreed with a store’s “% off” banner, we would show ours.</p>
+  </section>
+</main>
+
+<section class="wrap" id="detail" hidden></section>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>TagDrop</strong> is a hand-checked list, not a store: links take you to the
+    roundup where we read each price at its store. Prices were checked on the date shown
+    on each card and can change or sell out at any time.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
